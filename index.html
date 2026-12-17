@@ -1,11 +1,87 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Natal Mágico 2026</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <header>
+        <h1>🎄 Natal Mágico 2026</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="contato.html">Cadastro</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Bem-vindo ao Natal Mágico!</h2>
+            <p>
+                O Natal é uma época especial, cheia de amor,
+                união, esperança e momentos felizes.
+                Aqui você encontrará curiosidades, imagens
+                e o verdadeiro espírito natalino!
+            </p>
+
+            <a href="galeria.html">Conheça nossa galeria</a>
+        </section>
+
+        <section class="destaques">
+            <div class="card">
+                <h3>🎁 Tradições</h3>
+                <p>Conheça as tradições e os costumes natalinos.</p>
+            </div>
+
+            <div class="card">
+                <h3>🍽️ Ceia de Natal</h3>
+                <p>Descubra comidas deliciosas que fazem parte da celebração.</p>
+            </div>
+
+            <div class="card">
+                <h3>❤️ Espírito Solidário</h3>
+                <p>O Natal é tempo de compartilhar carinho e ajudar o próximo.</p>
+            </div>
+        </section>
+
+        <section class="midia">
+            <h2>Entre no clima de Natal! 🎅</h2>
+
+            <button onclick="mostrarVideo()">
+                ▶ Assistir vídeo de Natal
+            </button>
+
+            <button onclick="mostrarAudio()">
+                🎵 Ouvir música de Natal
+            </button>
+
+            <div id="videoNatal" style="display:none;">
+                <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed?listType=search&list=vídeo%20natalino"
+                    title="Vídeo de Natal"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div id="audioNatal" style="display:none;">
+                <p>🎶 Músicas natalinas</p>
+                <a href="https://www.youtube.com/results?search_query=m%C3%BAsicas+natalinas+instrumentais"
+                   target="_blank">
+                    Abrir músicas de Natal
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Natal Mágico | Atividade Escolar</p>
+    </footer>
+
 </body>
 </html>

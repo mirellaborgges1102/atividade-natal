@@ -1,20 +1,16 @@
 /* =====================================
    RESET GERAL
 ===================================== */
-
-
-{
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 
 /* =====================================
    CORES E ESTILO DO SITE
 ===================================== */
-
-
 body {
     font-family: Arial, sans-serif;
     background-color: #fdfaf6;
