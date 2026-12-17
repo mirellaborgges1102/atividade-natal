@@ -1,62 +1,103 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro Natalino</title>
+    <title>Contato - Natal Mágico</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
         <h1>🎄 Natal Mágico 2026</h1>
+
         <nav>
             <a href="index.html">Início</a>
             <a href="galeria.html">Galeria</a>
-            <a href="contato.html">Cadastro</a>
+            <a href="contato.html">Contato</a>
         </nav>
     </header>
 
-    <main>
-        <h1>Cadastro Natalino 🎁</h1>
+    <main class="pagina-contato">
 
-        <p>
-            Preencha seus dados para participar
-            da nossa comunidade natalina!
+        <h2>Entre em Contato 🎅</h2>
+
+        <p class="descricao-contato">
+            Conheça os responsáveis pelo nosso site natalino!
+            Estamos à disposição para dúvidas, sugestões e mensagens.
         </p>
 
-        <form id="formNatal" class="formulario">
+        <section class="equipe-contato">
 
-            <label for="nome">Nome completo:</label>
-            <input type="text" id="nome" required>
+            <!-- Primeiro responsável -->
+            <div class="card-contato">
 
-            <label for="cep">CEP:</label>
-            <input type="text" id="cep" maxlength="9"
-                   placeholder="Ex: 01001-000" required>
+                <img src="./img/mirella.jpg" alt="Mirella" class="foto-contato">
 
-            <label for="rua">Rua / Logradouro:</label>
-            <input type="text" id="rua" required>
+                <div class="informacoes-contato">
 
-            <label for="bairro">Bairro:</label>
-            <input type="text" id="bairro" required>
+                    <h3>Mirella Borges</h3>
 
-            <label for="cidade">Cidade:</label>
-            <input type="text" id="cidade" required>
+                    <p>
+                        Responsável pela organização do conteúdo
+                        e desenvolvimento das páginas do site.
+                    </p>
 
-            <label for="estado">Estado (UF):</label>
-            <input type="text" id="estado" maxlength="2" required>
+                    <p>
+                        <strong>✉ E-mail:</strong>
+                        mirella.b.silva@edu.senai.br
+                    </p>
 
-            <button type="submit">Enviar Cadastro 🎄</button>
+                    <p>
+                        <strong>📱 Telefone:</strong>
+                        (19) 99779-0211
+                    </p>
 
-        </form>
+                </div>
+
+            </div>
+
+            <!-- Segundo responsável -->
+            <div class="card-contato">
+
+                <img src="./img/luiz.jpg" alt="Luiz" class="foto-contato">
+
+                <div class="informacoes-contato">
+
+                    <h3>Luiz Otavio</h3>
+
+                    <p>
+                        Responsável pela seleção e organização das imagens e a introdução e desenvolvimento das pastas
+                        "galeria.html" e parte do "index.html"
+                    </p>
+
+                    <p>
+                        <strong>✉ E-mail:</strong>
+                         luiz.o.jesus@edu.senai.br
+                    </p>
+
+                    <p>
+                        <strong>📱 Telefone:</strong>
+                         (19) 99542-5970 </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <p class="mensagem-natal">
+            ✨ Que seu Natal seja cheio de amor, paz e alegria! ❤️
+        </p>
+
     </main>
 
     <footer>
         <p>© 2026 - Natal Mágico | Atividade Escolar</p>
     </footer>
 
-    <script src="script.js"></script>
-
 </body>
+
 </html>
