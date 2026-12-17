@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -31,13 +32,10 @@
 
         <section class="equipe-contato">
 
-            <!-- Pessoa 1 -->
             <div class="card-contato">
-
                 <img src="./img/mirella.jpg" alt="Foto Mirella" class="foto-contato">
 
                 <div class="informacoes-contato">
-
                     <h3>Mirella Boges</h3>
 
                     <p>
@@ -45,49 +43,85 @@
                         e desenvolvimento das páginas do site.
                     </p>
 
-                    <p>
-                        <strong>✉ E-mail:</strong>
+                    <p><strong>✉ E-mail:</strong>
                         mirella.b.silva@edu.senai.br
                     </p>
 
-                    <p>
-                        <strong>📱 Telefone:</strong>
+                    <p><strong>📱 Telefone:</strong>
                         (19) 99779-0211
                     </p>
-
                 </div>
-
             </div>
 
-            <!-- Pessoa 2 -->
             <div class="card-contato">
-
-                <img src="./img/luiz.jpg" 
-                alt="Foto Luiz" 
-                class="foto-contato">
+                <img src="./img/luiz.jpg" alt="Foto Luiz" class="foto-contato">
 
                 <div class="informacoes-contato">
-
                     <h3>Luiz Otavio</h3>
 
                     <p>
-                        Responsável pela pela seleção e organização das imagens e a introdução e desenvolvimento das
-                        pastas "galeria.html" e parte do "index.html"
+                        Responsável pela seleção e organização das imagens,
+                        introdução e desenvolvimento das pastas
+                        galeria.html e parte do index.html.
                     </p>
 
-                    <p>
-                        <strong>✉ E-mail:</strong>
+                    <p><strong>✉ E-mail:</strong>
                         luiz.o.jesus@edu.senai.br
                     </p>
 
-                    <p>
-                        <strong>📱 Telefone:</strong>
+                    <p><strong>📱 Telefone:</strong>
                         (19) 99542-5970
                     </p>
-
                 </div>
-
             </div>
+
+        </section>
+
+        <section class="secao-cadastro">
+
+            <h2>📬 Faça seu cadastro</h2>
+
+            <p class="descricao-contato">
+                Preencha seus dados. Ao informar o CEP,
+                o endereço será localizado automaticamente.
+            </p>
+
+            <form id="formNatal" class="formulario">
+
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome"
+                    placeholder="Digite seu nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email"
+                    placeholder="Digite seu e-mail" required>
+
+                <label for="cep">CEP:</label>
+                <input type="text" id="cep" name="cep"
+                    placeholder="00000-000" maxlength="9"
+                    inputmode="numeric" required>
+
+                <label for="rua">Rua:</label>
+                <input type="text" id="rua" name="rua"
+                    placeholder="Endereço" readonly>
+
+                <label for="bairro">Bairro:</label>
+                <input type="text" id="bairro" name="bairro"
+                    placeholder="Bairro" readonly>
+
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" name="cidade"
+                    placeholder="Cidade" readonly>
+
+                <label for="estado">Estado:</label>
+                <input type="text" id="estado" name="estado"
+                    placeholder="UF" readonly>
+
+                <button type="submit" class="botao">
+                    Enviar cadastro
+                </button>
+
+            </form>
 
         </section>
 
@@ -101,6 +135,7 @@
         <p>© 2026 - Natal Mágico | Atividade Escolar</p>
     </footer>
 
-</body>
+    <script src="script.js"></script>
 
+</body>
 </html>
