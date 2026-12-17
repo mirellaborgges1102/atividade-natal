@@ -377,3 +377,20 @@ footer {
         width: 100%;
     }
 }
+
+
+.imagem-galeria {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    display: block;
+    background-color: white;
+}
+
+.foto-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    display: block;
+    background-color: white;
+}
