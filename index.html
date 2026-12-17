@@ -11,16 +11,19 @@
 
     <header>
         <h1>🎄 Natal Mágico 2026</h1>
+
         <nav>
             <a href="index.html">Início</a>
             <a href="galeria.html">Galeria</a>
-            <a href="contato.html">Cadastro</a>
+            <a href="contato.html">Contato</a>
         </nav>
     </header>
 
     <main>
+
         <section class="hero">
             <h2>Bem-vindo ao Natal Mágico!</h2>
+
             <p>
                 O Natal é uma época especial, cheia de amor,
                 união, esperança e momentos felizes.
@@ -32,6 +35,7 @@
         </section>
 
         <section class="destaques">
+
             <div class="card">
                 <h3>🎁 Tradições</h3>
                 <p>Conheça as tradições e os costumes natalinos.</p>
@@ -46,42 +50,78 @@
                 <h3>❤️ Espírito Solidário</h3>
                 <p>O Natal é tempo de compartilhar carinho e ajudar o próximo.</p>
             </div>
+
         </section>
 
         <section class="midia">
+
             <h2>Entre no clima de Natal! 🎅</h2>
 
-            <button onclick="mostrarVideo()">
+            <button type="button" onclick="mostrarVideo()">
                 ▶ Assistir vídeo de Natal
             </button>
 
-            <button onclick="mostrarAudio()">
+            <button type="button" onclick="mostrarAudio()">
                 🎵 Ouvir música de Natal
             </button>
 
             <div id="videoNatal" style="display:none;">
+
+                <h3>🎄 Vídeo de Natal</h3>
+
                 <iframe
                     width="560"
                     height="315"
-                    src="https://www.youtube.com/watch?v=OPZ9rZD2RqY"
+                    src="https://www.youtube.com/embed/OPZ9rZD2RqY"
                     title="Vídeo de Natal"
                     allowfullscreen>
                 </iframe>
+
             </div>
 
             <div id="audioNatal" style="display:none;">
-                <p>🎶 Músicas natalinas</p>
+
+                <h3>🎶 Música de Natal</h3>
+
                 <a href="https://youtu.be/flA5ndOyZbI?si=2f3unGfW5t6izgfw"
-                   target="_blank">
-                    Abrir músicas de Natal
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Ouvir música natalina 🎵
+
                 </a>
+
             </div>
+
         </section>
+
     </main>
 
     <footer>
         <p>© 2026 - Natal Mágico | Atividade Escolar</p>
     </footer>
+
+    <script>
+
+        // Mostrar o vídeo de Natal
+        function mostrarVideo() {
+
+            document.getElementById("videoNatal").style.display = "block";
+
+            document.getElementById("audioNatal").style.display = "none";
+
+        }
+
+        // Mostrar o link da música de Natal
+        function mostrarAudio() {
+
+            document.getElementById("audioNatal").style.display = "block";
+
+            document.getElementById("videoNatal").style.display = "none";
+
+        }
+
+    </script>
 
 </body>
 </html>
